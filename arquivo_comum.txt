@@ -1,2 +1,3 @@
 Arquivo que será alterado tanto no local quanto no remoto
 -Linha que inseri na versão local
+-Linha que inseri na versao remota
